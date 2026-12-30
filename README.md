@@ -35,7 +35,7 @@
 
 ## 👤 Role & Project Scope
 
-* **Role:** Full-Stack Mobile Architect & Product Engineer ([Salim Moussaoui](https://github.com/salimmous))
+* **Role:** Full-Stack Mobile Architect & Product Engineer ([Salim Moustanir](https://github.com/salimmous))
 * **Production Platforms Shipped:** iOS App (`v2.0.2`), Apple Watch companion + WidgetKit extensions, Android App (`v7.9`), Django API server, Cloudflare Workers Edge AI gateway, and multilingual SEO/GEO web portal (`wazenai.com`).
 * **AI-Accelerated Delivery:** End-to-end architecture, native dual-platform UI/UX parity, backend ingestion/queues, and automated release pipelines.
 
